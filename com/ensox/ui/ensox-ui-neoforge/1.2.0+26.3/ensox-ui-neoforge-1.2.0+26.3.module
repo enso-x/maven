@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ensox.ui",
+    "module": "ensox-ui-neoforge",
+    "version": "1.2.0+26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ensox-ui-neoforge-1.2.0+26.3.jar",
+          "url": "ensox-ui-neoforge-1.2.0+26.3.jar",
+          "size": 251997,
+          "sha512": "ff855422f7e017ccf68a630a858cae88ca6afade5bd3739c761d101b588d5f0d6db022d4912db025cfafe57ac0783142fac9c2b80098c6901bb2ee93b99cd2c9",
+          "sha256": "e5e24e91b3434c49d5aeaa87ed61df9b0f45e62d8e6adfc9980ee2ff5a105980",
+          "sha1": "a2bd8746b76a75ac48ec5bcea59177d94f3ce5ac",
+          "md5": "cced11ff5f1f6ef4fccea950afe5bd0f"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ensox-ui-neoforge-1.2.0+26.3.jar",
+          "url": "ensox-ui-neoforge-1.2.0+26.3.jar",
+          "size": 251997,
+          "sha512": "ff855422f7e017ccf68a630a858cae88ca6afade5bd3739c761d101b588d5f0d6db022d4912db025cfafe57ac0783142fac9c2b80098c6901bb2ee93b99cd2c9",
+          "sha256": "e5e24e91b3434c49d5aeaa87ed61df9b0f45e62d8e6adfc9980ee2ff5a105980",
+          "sha1": "a2bd8746b76a75ac48ec5bcea59177d94f3ce5ac",
+          "md5": "cced11ff5f1f6ef4fccea950afe5bd0f"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ensox-ui-neoforge-1.2.0+26.3-sources.jar",
+          "url": "ensox-ui-neoforge-1.2.0+26.3-sources.jar",
+          "size": 114691,
+          "sha512": "8a83fb8af4953dac26583daa4f8520acaa60100a3f83f4b3dfd48cef22ae76516011c453761548d14564e23f364c97af521690a0b26c03dfecbd6c878aafad4b",
+          "sha256": "9a7403413bfa29a78d8d71a8bb3e26ba1554eeac945f54a856c65750275bf4a0",
+          "sha1": "084d18eeb844a18f6869e273498a24fabecfa48f",
+          "md5": "6efd71cc8104a65d6171c94a1be7648a"
+        }
+      ]
+    }
+  ]
+}

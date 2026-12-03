@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ensox.ui",
+    "module": "ensox-ui-common",
+    "version": "1.2.0+26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ensox-ui-common-1.2.0+26.3.jar",
+          "url": "ensox-ui-common-1.2.0+26.3.jar",
+          "size": 250441,
+          "sha512": "273b99e4c319df153ec4b83c38b36e35f81761041a4679efb4b3713aafa23b74c234b2e7a3b476eaee1ab7b345d2d684d73e6e158db2c79b6f79f83c1ba9ca95",
+          "sha256": "7148e62906d60c90fcb2eb0662d14a4b6daec785dcde0c929c7cccc61c056eab",
+          "sha1": "75f91109fd4c673229c41185c0fdf2f57ef24634",
+          "md5": "cdd7d63a505991d1114d8fb3a58f55f6"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ensox-ui-common-1.2.0+26.3.jar",
+          "url": "ensox-ui-common-1.2.0+26.3.jar",
+          "size": 250441,
+          "sha512": "273b99e4c319df153ec4b83c38b36e35f81761041a4679efb4b3713aafa23b74c234b2e7a3b476eaee1ab7b345d2d684d73e6e158db2c79b6f79f83c1ba9ca95",
+          "sha256": "7148e62906d60c90fcb2eb0662d14a4b6daec785dcde0c929c7cccc61c056eab",
+          "sha1": "75f91109fd4c673229c41185c0fdf2f57ef24634",
+          "md5": "cdd7d63a505991d1114d8fb3a58f55f6"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ensox-ui-common-1.2.0+26.3-sources.jar",
+          "url": "ensox-ui-common-1.2.0+26.3-sources.jar",
+          "size": 114448,
+          "sha512": "6620d229316e9fecd4bcb083fd7e26ba5199b6af0183af7e40c45540df3fb682b6d18397326cccf7635941800ca662ab92c6806e1d27259473fbe6a574898ece",
+          "sha256": "bd484b536e7e08f7e239098d07ab58e35eee61c3e2720c2913ed26b9ebb4c86c",
+          "sha1": "091abcc7fc7d51679cd9bb0c379600de044622ee",
+          "md5": "67239b0c73d519460ad75783fb1ba02b"
+        }
+      ]
+    }
+  ]
+}

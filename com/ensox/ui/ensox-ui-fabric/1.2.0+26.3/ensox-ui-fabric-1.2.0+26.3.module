@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.ensox.ui",
+    "module": "ensox-ui-fabric",
+    "version": "1.2.0+26.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "ensox-ui-fabric-1.2.0+26.3.jar",
+          "url": "ensox-ui-fabric-1.2.0+26.3.jar",
+          "size": 254272,
+          "sha512": "af515f6305525a0c3ab4c19d9dfcc357c87c35baebf720c3989fc4940d96b1f677121e3b976abd16d16c5b25765072b7c1af3f9519761920a1b6526deda74ff4",
+          "sha256": "cfb731a42e396117702d6f9989fd4f49f2bc5630609dc1e8d2c20bb267c2245a",
+          "sha1": "508c62d39e6442e49f642c4ddce463f55c73b4b9",
+          "md5": "6a47691641b25e5659b4798e44f5222a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-resource-loader-v1",
+          "version": {
+            "requires": "3.1.0+5af7744b5d"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ensox-ui-fabric-1.2.0+26.3.jar",
+          "url": "ensox-ui-fabric-1.2.0+26.3.jar",
+          "size": 254272,
+          "sha512": "af515f6305525a0c3ab4c19d9dfcc357c87c35baebf720c3989fc4940d96b1f677121e3b976abd16d16c5b25765072b7c1af3f9519761920a1b6526deda74ff4",
+          "sha256": "cfb731a42e396117702d6f9989fd4f49f2bc5630609dc1e8d2c20bb267c2245a",
+          "sha1": "508c62d39e6442e49f642c4ddce463f55c73b4b9",
+          "md5": "6a47691641b25e5659b4798e44f5222a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ensox-ui-fabric-1.2.0+26.3-sources.jar",
+          "url": "ensox-ui-fabric-1.2.0+26.3-sources.jar",
+          "size": 114693,
+          "sha512": "02a74ceabf2d301370a1d6ab720a3168bfd3deb12186c9bf5985b9f0fffd576af72e34816fc12d7eb08a2469244cc36b44fe4843b22e33f6c29f9dabbc1b17e6",
+          "sha256": "dbe274184848bd82b3cc1836ec61406fbca981c3cc8713d034486a97304df9c3",
+          "sha1": "30ffe824ae6d23008aa0d71a25ae13c2828d2940",
+          "md5": "cb3959ca98636f66afb015e3af8041c0"
+        }
+      ]
+    }
+  ]
+}
